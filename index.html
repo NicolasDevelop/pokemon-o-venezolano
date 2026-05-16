@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>¿Pokémon o Venezolano?</title>
+    <link rel="stylesheet" href="static/styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="scorebar" aria-label="Marcador">
+        <div>
+          <span class="label">Puntos</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span class="label">Racha</span>
+          <strong id="streak">0</strong>
+        </div>
+        <div>
+          <span class="label">Ronda</span>
+          <strong id="roundNumber">1</strong>
+        </div>
+      </section>
+
+      <section class="stage" aria-live="polite">
+        <p class="eyebrow">Adivina el origen del nombre</p>
+        <h1 id="name">Cargando...</h1>
+        <div class="actions">
+          <button id="pokemonBtn" type="button">Pokémon</button>
+          <button id="venezolanoBtn" type="button">Venezolano</button>
+        </div>
+      </section>
+
+      <section id="result" class="result hidden">
+        <div class="result-copy">
+          <p id="verdict" class="verdict"></p>
+          <p id="description"></p>
+        </div>
+        <img id="pokemonImage" class="pokemon-image hidden" alt="">
+      </section>
+
+      <button id="nextBtn" class="next hidden" type="button">Siguiente nombre</button>
+    </main>
+
+    <script src="static/app.js"></script>
+  </body>
+</html>
